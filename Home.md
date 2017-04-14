@@ -3,9 +3,6 @@
  不是为整个 Github 做 BP， 是为其中某一产品或某一功能，例如 wiki 、[managing project](https://www.youtube.com/watch?v=nI5VdsVl0FM)、[workflow](https://www.youtube.com/watch?v=aJnFGMclhU8)
 
 
-## 项目概述
-
-[团队项目协作仓库地址](https://github.com/13416136446/BP_Github)
 
 ## 项目简介：
 
