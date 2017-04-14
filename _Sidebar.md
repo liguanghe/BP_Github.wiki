@@ -1,5 +1,5 @@
 ## 参考
-
+[开智 BP 写作指南](https://github.com/AIWriter/Writer004/wiki/InfoBPTips)
 [github guide](https://guides.github.com/introduction/flow/)
 [像黑客一样学习与写作 - 阳志平的网志](http://www.yangzhiping.com/tech/hacker-writer.html)
 [Wiki and MoinMoin(built by S5)](http://s5rst.qiniucdn.com/050719-DriveIntoMoinPub/index.html)
