@@ -2,7 +2,9 @@
 
  不是为整个 Github 做 BP， 是为其中某一产品或某一功能，例如 wiki 、[managing project](https://www.youtube.com/watch?v=nI5VdsVl0FM)、[workflow](https://www.youtube.com/watch?v=aJnFGMclhU8)
 
-
+## 项目来源：
+开智学堂认知写作课结业项目：
+[招募 issue ](https://github.com/AIWriter/Writer004/issues/132)
 
 ## 项目简介：
 
